@@ -30,6 +30,8 @@
 <?php foreach ($page['scripts'] as $script): ?>
 <script defer src="<?= e(asset_url("js/$script.js")) ?>"></script>
 <?php endforeach; ?>
+<?php /* Visitors, counted in Vidasi app's Care: no cookies, and local copies aren't counted. */ ?>
+<script defer src="https://app.vidasi.dev/count.js"></script>
 </head>
 <body data-api="<?= e(url('api/')) ?>" data-version="<?= e(data_version()) ?>"<?= $page['body'] ?? '' ?>>
 
